@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071014">
+  <meta name="description" content="ASTRAWORK is a Minecraft Java launcher for Android. Organize instances, mods, graphics, and touch controls in one place.">
+  <title>ASTRAWORK — Minecraft Java on Android</title>
+  <link rel="icon" type="image/png" href="assets/astrawork-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-progress" aria-hidden="true"><span></span></div>
+  <canvas class="matrix-rain" aria-hidden="true"></canvas>
+  <div class="ambient ambient--one" aria-hidden="true"></div>
+  <div class="ambient ambient--two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ASTRAWORK, home">
+      <img src="assets/astrawork-icon.png" alt="" width="42" height="42">
+      <span class="brand__text">ASTRAWORK<span class="brand__sub">ANDROID JAVA LAUNCHER</span></span>
+    </a>
+    <button class="menu-toggle glass" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#experiencia">Features</a>
+      <a href="#renderizado">Graphics</a>
+      <a href="#strow">STROW Local</a>
+      <a class="nav-download" href="#descarga">Download <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <section class="hero section-wrap">
+      <div class="hero__copy reveal">
+        <div class="eyebrow glass"><span class="status-dot"></span> MINECRAFT JAVA · ANDROID</div>
+        <h1>Your Minecraft world,<br><span>in your hands.</span></h1>
+        <p class="hero__lead">Bring your Java instances to your phone. Keep versions, mods, graphics, and touch controls together in one launcher built for Android.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#descarga">Get ASTRAWORK <span aria-hidden="true">↓</span></a>
+          <a class="button button--outline" href="#experiencia">Explore the launcher <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero__note"><span class="release-pulse" aria-hidden="true"></span> Version 2.8.9 is ready <span class="hero__note-divider">·</span> ARM64 and ARM32</div>
+      </div>
+
+      <div class="hero-art reveal reveal--late" aria-label="ASTRAWORK running on a phone">
+        <div class="orbit orbit--outer" aria-hidden="true"></div>
+        <div class="orbit orbit--inner" aria-hidden="true"></div>
+        <div class="phone-frame">
+          <img class="phone-screen" src="assets/astrawork-real-screen.jpg" alt="ASTRAWORK's Matrix-themed home screen showing Java mode, a selected modpack, recommended mods, and the TAP TO PLAY button" width="2772" height="1280">
+        </div>
+      </div>
+      <a class="scroll-cue" href="#experiencia" aria-label="Scroll to the next section"><span></span></a>
+    </section>
+
+    <section class="capability-strip" aria-label="Main features">
+      <div class="capability-strip__track">
+        <span>MINECRAFT JAVA</span><i>✦</i><span>INSTANCES</span><i>✦</i><span>MODS & SHADERS</span><i>✦</i><span>TOUCH CONTROLS</span><i>✦</i><span>ANDROID</span><i>✦</i><span>MINECRAFT JAVA</span><i>✦</i><span>INSTANCES</span><i>✦</i><span>MODS & SHADERS</span><i>✦</i><span>TOUCH CONTROLS</span><i>✦</i><span>ANDROID</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="download-section download-section--top section-wrap" id="descarga">
+      <div class="download-card glass reveal">
+        <div class="download-card__orb" aria-hidden="true"><img src="assets/astrawork-icon.png" alt="" width="94" height="94"></div>
+        <div class="download-intro">
+          <span class="eyebrow">ASTRAWORK FOR ANDROID</span>
+          <h2>Download<br><span>ASTRAWORK.</span></h2>
+          <p>ASTRAWORK 2.8.9 for Android. Choose the APK that matches your phone architecture.</p>
+        </div>
+        <div class="download-options" aria-label="ASTRAWORK versions for Android">
+          <article class="download-option glass">
+            <div class="download-option__top"><span class="download-abi">ARM64</span><span class="download-bits">64 BITS</span></div>
+            <h3>Android 64-bit</h3>
+            <p>ABI arm64-v8a · for most modern phones.</p>
+            <span class="download-option__status">OFFICIAL RELEASE · VERSION 2.8.9</span>
+            <a class="vt-check" href="https://www.virustotal.com/gui/file/54576777b4f77c1d5fddd466f3482df17cac3b6d3f7d27ab2c87704a923bf1da/detection" target="_blank" rel="noopener noreferrer" aria-label="View the previous VirusTotal report for ASTRAWORK 2.8.8 ARM64">
+              <span class="vt-check__mark" aria-hidden="true">✓</span>
+              <span class="vt-check__copy"><strong>Previous VirusTotal report · v2.8.8</strong><small>ARM64 · The current v2.8.9 APK has not been scanned</small></span>
+              <span class="vt-check__arrow" aria-hidden="true">↗</span>
+            </a>
+<a class="button" aria-label="Download ASTRAWORK 2.8.9 for Android ARM64, 64-bit" href="https://github.com/hackstop63-droid/astrawork-downloads/releases/download/v2.8.9/ASTRAWORK-arm64-v2.8.9.apk">DOWNLOAD ASTRAWORK.apk <span>↓</span></a>
+          </article>
+          <article class="download-option glass">
+            <div class="download-option__top"><span class="download-abi">ARM32</span><span class="download-bits">32 BITS</span></div>
+            <h3>Android 32-bit</h3>
+            <p>ABI armeabi-v7a · for compatible 32-bit ARM phones.</p>
+            <span class="download-option__status">OFFICIAL RELEASE · VERSION 2.8.9</span>
+            <a class="vt-check" href="https://www.virustotal.com/gui/file/3a401a38bc5adcd209d626baf239cbfad6605391d665222afb1c64a93b0c28e7/detection" target="_blank" rel="noopener noreferrer" aria-label="View the previous VirusTotal report for ASTRAWORK 2.8.8 ARM32">
+              <span class="vt-check__mark" aria-hidden="true">✓</span>
+              <span class="vt-check__copy"><strong>Previous VirusTotal report · v2.8.8</strong><small>ARM32 · The current v2.8.9 APK has not been scanned</small></span>
+              <span class="vt-check__arrow" aria-hidden="true">↗</span>
+            </a>
+<a class="button" aria-label="Download ASTRAWORK 2.8.9 for Android ARM32, 32-bit" href="https://github.com/hackstop63-droid/astrawork-downloads/releases/download/v2.8.9/ASTRAWORK-arm32-v2.8.9.apk">DOWNLOAD ASTRAWORK.apk <span>↓</span></a>
+          </article>
+        </div>
+        <small class="download-footnote">ASTRAWORK does not include Minecraft. Playing requires an authorized account and a copy of the game.<br><span class="vt-disclaimer">VirusTotal reports above are for ASTRAWORK 2.8.8, not the current 2.8.9 APKs. New scans are pending. Automated results may time out or not support the file type and cannot guarantee that a file is threat-free.</span></small>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="experiencia">
+      <div class="section-heading reveal">
+        <span class="eyebrow eyebrow--plain">MADE FOR PLAY</span>
+        <h2>It starts<br>with your <span>instance.</span></h2>
+        <p>Organize your game your way. ASTRAWORK keeps versions and settings close at hand in an interface designed for touchscreens.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card--large glass reveal" id="versiones">
+          <div class="feature-card__top"><span class="feature-index">01 / INSTANCES</span><span class="feature-icon">◫</span></div>
+          <div class="stack-visual" aria-hidden="true"><div class="stack-layer stack-layer--back">FABRIC <span>1.21.x</span></div><div class="stack-layer stack-layer--mid">VANILLA <span>1.20.x</span></div><div class="stack-layer stack-layer--front">YOUR PROFILE <span>● ACTIVE</span></div></div>
+          <h3>Every world,<br>in its place.</h3>
+          <p>Manage game versions and installations with separate settings for each instance.</p>
+          <a class="text-link" href="#compatibilidad">View compatibility <span>↗</span></a>
+        </article>
+        <article class="feature-card glass reveal reveal--late" id="mods">
+          <div class="feature-card__top"><span class="feature-index">02 / MODS</span><span class="feature-icon">✣</span></div>
+          <div class="mod-orbit" aria-hidden="true"><span>F</span><span>I</span><span>S</span><b>✦</b></div>
+          <h3>Choose how<br>to play.</h3>
+          <p>Set up loaders and manage mods, resource packs, and shaders from your instances.</p>
+          <a class="text-link" href="#compatibilidad">View compatibility <span>↗</span></a>
+        </article>
+        <article class="feature-card feature-card--controls glass reveal" id="controles">
+          <div class="feature-card__top"><span class="feature-index">03 / CONTROLS</span><span class="feature-icon">⌖</span></div>
+          <figure class="controls-photo">
+            <img src="assets/controls-layout-clean.jpg" alt="ASTRAWORK touchscreen controls, with the specified buttons removed" width="2772" height="1280" loading="lazy">
+            <figcaption><span>TOUCH CONTROLS</span><span>REAL SCREENSHOT</span></figcaption>
+          </figure>
+          <h3>More controls.<br>More ways to play.</h3>
+          <p>Use customizable touchscreen controls or connect a compatible controller.</p>
+          <a class="text-link" href="#compatibilidad">View compatibility <span>↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="renderer-section" id="renderizado">
+      <div class="renderer-glow" aria-hidden="true"></div>
+      <div class="section-wrap renderer-layout">
+        <div class="renderer-copy reveal">
+          <span class="eyebrow eyebrow--plain">GRAPHICS, YOUR WAY</span>
+          <h2>More options<br>for <span>your display.</span></h2>
+          <p>Choose from built-in renderers and tune the experience for your device. MobileGlues is available without installing a separate app.</p>
+          <div class="renderer-note glass"><span class="renderer-note__symbol">✦</span><span><b>MobileGlues built in</b><small>Shader compatibility depends on your device, driver, game, and mods.</small></span></div>
+          <a class="button button--outline" href="#compatibilidad">Compatibility details <span>↗</span></a>
+        </div>
+        <div class="renderer-visual reveal reveal--late" aria-hidden="true">
+          <div class="lens lens--one"></div><div class="lens lens--two"></div><div class="lens-center"><span>GL</span><i>ES</i></div>
+          <div class="render-chip render-chip--a glass">OPENGL ES <b>3.x</b></div>
+          <div class="render-chip render-chip--b glass"><i></i> MOBILEGLUES</div>
+          <div class="render-chip render-chip--c glass">SHADERS <b>↗</b></div>
+          <div class="render-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap compatibility" id="compatibilidad">
+      <div class="section-heading section-heading--center reveal">
+        <span class="eyebrow eyebrow--plain">YOUR SETUP</span>
+        <h2>Set up. Tune.<br><span>Enter your world.</span></h2>
+        <p>A flexible foundation for organizing your game on Android.</p>
+      </div>
+      <div class="compat-row">
+        <a class="compat-item glass reveal" href="#versiones"><span class="compat-number">01</span><span><b >Versions</b><small>Install and organize compatible Minecraft Java versions.</small></span><span class="compat-arrow" aria-hidden="true">↗</span></a>
+        <a class="compat-item glass reveal reveal--late" href="#mods"><span class="compat-number">02</span><span><b>Loaders and mods</b><small>Manage loader installations and the content in your instances.</small></span><span class="compat-arrow" aria-hidden="true">↗</span></a>
+        <a class="compat-item glass reveal" href="#renderizado"><span class="compat-number">03</span><span><b>Renderers</b><small>Graphics options vary by GPU and game version.</small></span><span class="compat-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="strow-section" id="strow">
+      <div class="section-wrap strow-layout">
+        <div class="strow-visual reveal" aria-hidden="true">
+          <div class="strow-window glass"><div class="strow-window__top"><span class="strow-mark">S</span><span>STROW LOCAL <small>ASTRAWORK ASSISTANT</small></span><i class="window-dots"><b></b><b></b><b></b></i></div><div class="scan-lines"><span>STARTING LOCAL ANALYSIS</span><i></i><span>CHECKING GAME LOG</span><i></i><span>LOOKING FOR LIKELY CAUSES</span></div><div class="diagnosis"><span>ANALYSIS COMPLETE</span><b>Missing dependency</b><small>Check the version required by the mod and its loader.</small></div><div class="strow-input">Ask about your log <span>↑</span></div></div>
+        </div>
+        <div class="strow-copy reveal reveal--late"><span class="eyebrow eyebrow--plain">STROW LOCAL</span><h2>Errors can<br>also give you <span>clues.</span></h2><p>Analyze logs offline and get likely causes and troubleshooting steps built into ASTRAWORK.</p><div class="privacy-pill glass"><span>●</span> Your data stays on your device</div></div>
+      </div>
+    </section>
+
+    <section class="faq section-wrap">
+      <div class="faq-heading reveal"><span class="eyebrow eyebrow--plain">FAQ</span><h2>Before you<br><span>begin.</span></h2></div>
+      <div class="faq-list reveal reveal--late">
+        <details><summary>Does ASTRAWORK include Minecraft?<span>+</span></summary><p>No. ASTRAWORK is a launcher. Game files are downloaded from official sources, and you need an account with legitimate access to play.</p></details>
+        <details><summary>Can I use shaders on any phone?<span>+</span></summary><p>Compatibility depends on the GPU, driver, Minecraft version, and installed mods. MobileGlues requires OpenGL ES 3.x, and each shader may have its own requirements.</p></details>
+        <details><summary>Do I need to install MobileGlues separately?<span>+</span></summary><p>Not to use the renderer built into ASTRAWORK. Graphics may vary between devices.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand brand--footer" href="#top"><img src="assets/astrawork-icon.png" alt="" width="36" height="36"><span class="brand__text">ASTRAWORK<span class="brand__sub">ANDROID JAVA LAUNCHER</span></span></a>
+    <div class="footer-note"><span>ASTRAWORK is an independent project.</span><span>Minecraft is a trademark of Mojang Studios and Microsoft.</span></div>
+    <a class="back-top" href="#top">BACK TO TOP <span>↑</span></a>
+  </footer>
+  <a class="strow-orb strow-orb--fixed" href="#strow" aria-label="Go to STROW Local" title="STROW Local"><span>S</span><i></i></a>
+</body>
+</html>
