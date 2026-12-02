@@ -1,21 +1,32 @@
-# ASTRAWORK website
+# ASTRAWORK official website
 
-Static landing page with no build step or runtime dependencies. It uses a responsive graphite-and-teal visual system, glass panels, subtle motion, and a Matrix-inspired canvas effect.
+The public landing page for ASTRAWORK, a Minecraft Java launcher for Android. The site is a static HTML, CSS, and JavaScript project with no build step or runtime dependencies.
+
+## Website features
+
+- Spanish and English interface, with browser-language detection and a manual language switch.
+- Direct links to the official ARM64 and ARM32 APK releases.
+- Project news, community links, and the ASTRAWORK Discord invite.
+- Responsive layout, reduced-motion support, and a lightweight Matrix-inspired background.
 
 ## Preview locally
 
-From the repository root:
+From this repository's root, run:
 
 ```sh
-python3 -m http.server 8000 --directory website
+python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+Then visit <http://localhost:8000>.
 
-## Downloads and publishing
+## Publishing
 
-The page links directly to the ARM64 and ARM32 APK assets in the public GitHub release repository `hackstop63-droid/astrawork-downloads`. Publish signed release APKs there, then deploy only the static website to Firebase Hosting. APK files are excluded from Firebase Hosting by `firebase.json`.
+GitHub Pages serves the `main` branch from the repository root at <https://hackstop63-droid.github.io/>. Push site changes to `main`; no APKs or signing files belong in this repository. The download buttons point to signed APK assets hosted in the separate public release repository `hackstop63-droid/astrawork-downloads`.
 
-The current download buttons link to the ASTRAWORK 2.8.9 ARM64 and ARM32 APKs in the public GitHub release repository. The VirusTotal cards still link to the exact 2.8.8 APK hashes and are labeled as previous scans; scans for 2.8.9 are pending. Automated results may time out or not support the file type and are not a guarantee that a file is threat-free.
+The VirusTotal links shown on the site are specifically for the older 2.8.8 APKs. They must not be presented as scans of the current 2.8.9 release. Automated scan results are not a guarantee that a file is threat-free.
 
-Release signing uses `$HOME/.config/astrawork/release-signing.properties` and a keystore outside the repository. Keep those private and back them up securely; future updates need the same signing key.
+## Project links
+
+- Community: <https://discord.gg/DDDN7n7Nh>
+- Website source: <https://github.com/hackstop63-droid/hackstop63-droid.github.io>
+- APK releases: <https://github.com/hackstop63-droid/astrawork-downloads/releases>
